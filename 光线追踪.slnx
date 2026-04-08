@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="光线追踪.vcxproj" Id="bc39f57d-1df8-4fc0-b550-0a91f9f3faf9" />
+</Solution>
